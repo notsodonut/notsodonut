@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg?v=45896f56" width="72%" alt="github stats for notsodonut" />
+  <img src="assets/stats.svg?v=3eee6e4d" width="72%" alt="github stats for notsodonut" />
 </p>
 
 <p align="center">
